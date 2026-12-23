@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubtsovo Store — официальный сайт</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b12;color:#f5f7ff;font-family:Arial,sans-serif}
+header{background:#101827;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #263957}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:85px;height:65px;object-fit:contain}
+.logo h1{font-size:23px;margin:0}
+.logo span{color:#287cff}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#3985ff}
+.notice{
+background:#182b49;
+border-bottom:1px solid #3476cf;
+padding:13px 20px;
+text-align:center;
+color:#a9caff;
+font-size:14px;
+line-height:1.6;
+}
+.notice strong{color:white}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(130deg,#101d35,#080b12)}
+.hero h2{font-size:38px;margin:0 0 15px}
+.hero p{color:#aab8d0}
+section{padding:45px 6%;max-width:1250px;margin:auto}
+h2{color:#fff}
+h3{color:#438aff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#111b2b;border:1px solid #263957;border-radius:13px;padding:20px}
+.card h3{margin-top:0}
+.price{font-size:22px;font-weight:bold;color:#4b91ff}
+button{background:#287cff;color:white;border:0;padding:11px 17px;border-radius:7px;cursor:pointer;margin-top:10px}
+button:hover{background:#1764d5}
+a{color:#5d9bff}
+.status{font-weight:bold}
+.full{color:#48d69a}
+.limited{color:#ffc45c}
+.blocked{color:#ff6969}
+.country{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid #263957;padding:12px 0}
+footer{background:#101827;text-align:center;padding:30px;color:#aab8d0}
+.modal{display:none;position:fixed;inset:0;background:#000c;align-items:center;justify-content:center;padding:20px;z-index:5}
+.modal-box{background:#152238;border:1px solid #3b5b88;border-radius:14px;padding:25px;max-width:450px;width:100%}
+.close{float:right;background:#34445c}
+input{padding:12px;border-radius:7px;border:1px solid #34445c;background:#0d1625;color:white;width:100%;margin:10px 0}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<!-- Загрузить логотип в репозиторий GitHub под именем logo.png -->
+<img src="logo.png" alt="Логотип Rubtsovo Store">
+<h1>Rubtsovo <span>Store</span></h1>
+</div>
+
+<nav>
+<a href="#phones">Romafon</a>
+<a href="#tablets">Планшеты</a>
+<a href="#romaai">Roma.ai</a>
+<a href="#countries">Страны</a>
+<a href="#privacy">Конфиденциальность</a>
+<a href="#telegram">Telegram</a>
+</nav>
+</header>
+
+<!-- Уведомление о вымышленной компании -->
+<div class="notice">
+<strong>ВНИМАНИЕ!</strong>
+Rubtsovo Store — вымышленная компания.
+Все продукты, услуги и цены представлены в рамках вымышленного проекта.
+</div>
+
+<div class="hero">
+<h2>Технологии нового поколения</h2>
+<p>Rubtsovo Store — смартфоны, планшеты и цифровые технологии.</p>
+<p>Официальная площадка продукции Romafon и Roma.ai.</p>
+</div>
+
+<section id="phones">
+<h2>Смартфоны Romafon</h2>
+<div class="grid" id="phoneList"></div>
+</section>
+
+<section id="tablets">
+<h2>Планшеты Romafon</h2>
+<div class="grid" id="tabletList"></div>
+</section>
+
+<section id="romaai">
+<h2>Roma.ai</h2>
+<div class="card">
+<h3>Искусственный интеллект от Rubtsovo Store</h3>
+
+<p>
+Roma.ai — вымышленная нейросеть для работы с текстом,
+изображениями, видео, программным кодом и другими цифровыми инструментами.
+</p>
+
+<p>Доступность отдельных возможностей зависит от страны.</p>
+
+<h3>Возможности Roma.ai</h3>
+<ul>
+<li>Работа с текстом</li>
+<li>Генерация изображений</li>
+<li>Генерация видео</li>
+<li>Генерация программного кода</li>
+<li>Дополнительная функция Roma.ai</li>
+</ul>
+
+<p>
+Roma.ai поддерживает работу с текстовой информацией,
+создание изображений и видео, а также генерацию программного кода
+для различных языков программирования.
+</p>
+
+<p>
+В некоторых странах генерация видео и дополнительная функция ограничены.
+Генерация текста, изображений и кода в этом списке ограничений не указана.
+</p>
+</div>
+</section>
+
+<section id="countries">
+<h2>Доступность Roma.ai по странам</h2>
+<p>Ниже указана политика доступности Roma.ai в рамках концепции Rubtsovo Store.</p>
+
+<h3 class="limited">Ограниченный доступ</h3>
+<div id="limitedCountries"></div>
+
+<h3 class="blocked">Полностью запрещено</h3>
+<div id="blockedCountries"></div>
+
+<h3 class="full">Полный доступ</h3>
+<div class="card">
+<p>Все страны, которые не перечислены в списках ограниченного доступа и полного запрета, имеют полный доступ к Roma.ai.</p>
+</div>
+</section>
+
+<section id="privacy">
+<h2>Политика конфиденциальности</h2>
+<div class="card">
+
+<h3>1. Общие положения</h3>
+<p>Rubtsovo Store уважает конфиденциальность посетителей сайта и стремится защищать предоставляемую ими информацию.</p>
+
+<h3>2. Сбор информации</h3>
+<p>Сайт может получать техническую информацию, необходимую для его корректной работы. Не отправляйте через сайт пароли, платёжные данные и другую секретную информацию.</p>
+
+<h3>3. Использование информации</h3>
+<p>Информация не должна использоваться для незаконного распространения, обмана или нарушения прав посетителей.</p>
+
+<h3>4. Cookies</h3>
+<p>В будущем сайт может использовать cookies для сохранения настроек и улучшения работы сервисов.</p>
+
+<h3>5. Сторонние сервисы</h3>
+<p>При переходе на сторонние сайты, включая Telegram, действуют правила конфиденциальности соответствующих сервисов.</p>
+
+<h3>6. Безопасность</h3>
+<p>Rubtsovo Store рекомендует пользователям не передавать третьим лицам свои пароли и данные доступа.</p>
+
+<h3>7. Изменения политики</h3>
+<p>Компания может обновлять настоящую политику. Актуальная версия будет размещаться на этой странице.</p>
+
+</div>
+</section>
+
+<section id="telegram">
+<h2>Telegram Rubtsovo Store</h2>
+<div class="card">
+<p>Новости компании, обновления продукции и информация о проектах.</p>
+<a href="https://t.me/+mlF7Bzyw7G8wM2My" target="_blank" rel="noopener noreferrer">
+<button>Перейти в Telegram</button>
+</a>
+</div>
+</section>
+
+<section id="about">
+<h2>О компании</h2>
+<div class="card">
+<p>Rubtsovo Store — вымышленная компания, представленная на этом сайте направлениями Romafon и Roma.ai.</p>
+<p>На сайте размещена информация о продукции, цифровых сервисах и доступности функций в разных странах.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Rubtsovo Store</p>
+<p>Телефоны • Аксессуары • Гаджеты • Roma.ai</p>
+<a href="#privacy">Политика конфиденциальности</a>
+<br><br>
+<a href="https://t.me/+mlF7Bzyw7G8wM2My" target="_blank" rel="noopener noreferrer">Наш Telegram</a>
+</footer>
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<button class="close" onclick="closeModal()">Закрыть</button>
+<div id="modalContent"></div>
+</div>
+</div>
+
+<script>
+const phones=[
+["Romafon 10xppv3",149],
+["Romafon 20xppv3",199],
+["Romafon 30xppv3",249],
+["Romafon 40xppv3",299],
+["Romafon 50xppv3",349],
+["Romafon 60xppv3",399],
+["Romafon 70xppv3",449],
+["Romafon 80xppv3",549],
+["Romafon 90xppv3",649],
+["Romafon Ultra",699],
+["Romafon Ultra Max",799],
+["Romafon 100xppv3",849],
+["Romafon Ultra Vision",929]
+];
+
+const tablets=[
+["Romafon Tab 1",149],
+["Romafon Tab 2 Pro",279],
+["Romafon Tab Ultra",499]
+];
+
+function renderProducts(items,target,type){
+document.getElementById(target).innerHTML=items.map((item,index)=>`
+<div class="card">
+<h3>${item[0]}</h3>
+<p>${type}</p>
+<p class="price">$${item[1]}</p>
+<button onclick="showProduct('${item[0]}',${item[1]},'${type}')">Подробнее</button>
+</div>`).join("");
+}
+
+function showProduct(name,price,type){
+document.getElementById("modalContent").innerHTML=`
+<h2>${name}</h2>
+<p>Категория: ${type}</p>
+<p class="price">$${price}</p>
+<p>Информация о модели и её параметрах.</p>
+<p>Все цены и характеристики на демонстрационном сайте являются условными.</p>`;
+document.getElementById("modal").style.display="flex";
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+
+renderProducts(phones,"phoneList","Смартфон");
+renderProducts(tablets,"tabletList","Планшет");
+
+const limited=[
+"Украина","США","Финляндия","Никарагуа","Германия",
+"Италия","Дания","Эстония","Китай","Япония","Индия"
+];
+
+const blocked=[
+"КНДР","Иран","Йемен","Туркменистан",
+"Австрия","Афганистан","Латвия"
+];
+
+function renderCountries(items,target,status){
+document.getElementById(target).innerHTML=items.map(country=>`
+<div class="country">
+<span>${country}</span>
+<span class="status ${status}">
+${status==="limited"?"Ограниченный доступ":"Полный запрет"}
+</span>
+</div>`).join("");
+}
+
+renderCountries(limited,"limitedCountries","limited");
+renderCountries(blocked,"blockedCountries","blocked");
+</script>
+
+</body>
+</html>
