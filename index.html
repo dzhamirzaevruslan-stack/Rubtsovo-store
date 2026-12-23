@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubtsovo Store</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0b1020;
+color:#fff;
+}
+header{
+background:#131e32;
+padding:22px;
+text-align:center;
+border-bottom:1px solid #293953;
+}
+.logo{font-size:27px;font-weight:bold;color:#70baff}
+nav{
+display:flex;justify-content:center;
+flex-wrap:wrap;gap:17px;padding:17px;
+background:#101a2b;
+}
+nav a{color:white;text-decoration:none}
+nav a:hover{color:#70baff}
+.hero{
+text-align:center;padding:80px 20px;
+background:linear-gradient(135deg,#18345c,#101522);
+}
+.hero h1{font-size:42px;color:#70baff}
+.hero p{color:#d0dbea;font-size:17px}
+section{max-width:1050px;margin:auto;padding:50px 22px}
+h2{color:#70baff;border-bottom:1px solid #344763;padding-bottom:12px}
+p{line-height:1.8;color:#d0d8e5}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:17px;
+}
+.card{
+background:#18243a;
+border:1px solid #293b58;
+border-radius:13px;
+padding:20px;
+}
+.card h3{color:#70baff}
+.price{font-size:19px;color:#fff;font-weight:bold}
+.category{font-size:12px;color:#8ebeff}
+.tag{
+display:inline-block;
+padding:5px 10px;
+border-radius:6px;
+background:#263e60;
+color:#a9d2ff;
+font-size:12px;
+}
+.note{
+background:#17263d;
+border-left:4px solid #70baff;
+padding:15px;
+margin-top:20px;
+}
+footer{
+text-align:center;padding:30px;
+background:#080d17;color:#8998ad;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">RUBTSOVO STORE</div>
+<p>Technology for everyone</p>
+</header>
+
+<nav>
+<a href="#home">Главная</a>
+<a href="#about">О компании</a>
+<a href="#history">История</a>
+<a href="#phones">Телефоны</a>
+<a href="#projects">Проекты</a>
+<a href="#policy">Политика</a>
+<a href="#community">Сообщество</a>
+</nav>
+
+<div class="hero" id="home">
+<h1>Rubtsovo Store</h1>
+<p>Технологии, электроника и цифровые возможности.</p>
+<p>Technology for everyone.</p>
+<span class="tag">ВЫМЫШЛЕННАЯ КОМПАНИЯ</span>
+</div>
+
+<section id="about">
+<h2>О компании</h2>
+<p>
+Rubtsovo Store — вымышленная технологическая компания,
+созданная как творческий проект. Компания занимается
+концепциями смартфонов, программного обеспечения,
+искусственного интеллекта и цифровых сервисов.
+</p>
+<p>
+Все представленные устройства, названия моделей,
+характеристики и цены являются частью вымышленной
+вселенной Rubtsovo Store.
+</p>
+</section>
+
+<section id="history">
+<h2>История компании</h2>
+<p>
+Rubtsovo Store появилась как идея создания
+собственной технологической компании с уникальными
+устройствами и цифровой экосистемой.
+</p>
+<p>
+Главным направлением мобильной электроники
+стал бренд Romafon. Позже появились концепции
+Roma.ai и других цифровых продуктов.
+</p>
+<p>
+Основная задача компании — разработка
+разнообразных устройств для разных бюджетов
+и потребностей пользователей.
+</p>
+</section>
+
+<section id="phones">
+<h2>Romafon — смартфоны</h2>
+<p>
+Romafon — единый бренд всех смартфонов
+Rubtsovo Store. Модели отличаются номером,
+возможностями и ценовой категорией.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<span class="category">БЮДЖЕТНЫЙ</span>
+<h3>Romafon 10xppv3</h3>
+<p>Доступный смартфон для повседневных задач.</p>
+<p class="price">Начальный уровень</p>
+<span class="tag">Basic</span>
+</div>
+
+<div class="card">
+<span class="category">БЮДЖЕТНЫЙ+</span>
+<h3>Romafon 20xppv3</h3>
+<p>Более функциональная модель начального класса.</p>
+<p class="price">Доступная цена</p>
+<span class="tag">Basic Plus</span>
+</div>
+
+<div class="card">
+<span class="category">СРЕДНИЙ КЛАСС</span>
+<h3>Romafon 30xppv3</h3>
+<p>Сбалансированная модель для работы и развлечений.</p>
+<p class="price">Средняя цена</p>
+<span class="tag">Standard</span>
+</div>
+
+<div class="card">
+<span class="category">СРЕДНИЙ КЛАСС+</span>
+<h3>Romafon 40xppv3</h3>
+<p>Расширенные возможности и улучшенная комплектация.</p>
+<p class="price">Средняя цена+</p>
+<span class="tag">Standard Plus</span>
+</div>
+
+<div class="card">
+<span class="category">ПРЕМИУМ</span>
+<h3>Romafon 50xppv3</h3>
+<p>Продвинутый смартфон с премиальными возможностями.</p>
+<p class="price">Высокий класс</p>
+<span class="tag">Premium</span>
+</div>
+
+<div class="card">
+<span class="category">ФЛАГМАН</span>
+<h3>Romafon Ultra</h3>
+<p>Самая продвинутая категория смартфонов Romafon.</p>
+<p class="price">Флагманский уровень</p>
+<span class="tag">Ultra</span>
+</div>
+
+</div>
+
+<div class="note">
+<strong>Линейка Romafon:</strong>
+Все модели относятся к одному бренду.
+Номера обозначают разные поколения и уровни устройств.
+Ultra — отдельная флагманская серия.
+</div>
+</section>
+
+<section id="projects">
+<h2>Другие проекты</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Roma.ai</h3>
+<p>Вымышленный проект искусственного интеллекта.</p>
+</div>
+
+<div class="card">
+<h3>Roma Image</h3>
+<p>Концепция генерации изображений.</p>
+</div>
+
+<div class="card">
+<h3>Roma Video</h3>
+<p>Концепция генерации видео.</p>
+</div>
+
+<div class="card">
+<h3>Roma Cloud</h3>
+<p>Концепция облачного хранилища.</p>
+</div>
+
+<div class="card">
+<h3>Roma Store</h3>
+<p>Концепция магазина приложений.</p>
+</div>
+
+<div class="card">
+<h3>Roma Security</h3>
+<p>Направление цифровой безопасности.</p>
+</div>
+
+<div class="card">
+<h3>Roma OS</h3>
+<p>Концепция операционной системы.</p>
+</div>
+
+</div>
+</section>
+
+<section id="policy">
+<h2>Политика компании</h2>
+<div class="grid">
+<div class="card">
+<h3>Конфиденциальность</h3>
+<p>Уважение к личной информации пользователей.</p>
+</div>
+<div class="card">
+<h3>Нейтральность</h3>
+<p>Политическая нейтральность и свобода взглядов.</p>
+</div>
+<div class="card">
+<h3>Равенство</h3>
+<p>Уважение ко всем людям независимо от происхождения.</p>
+</div>
+<div class="card">
+<h3>Безопасность</h3>
+<p>Защита устройств и цифровых данных.</p>
+</div>
+<div class="card">
+<h3>Прозрачность</h3>
+<p>Понятные правила и честная информация.</p>
+</div>
+<div class="card">
+<h3>Свобода выбора</h3>
+<p>Уважение к решениям и настройкам пользователей.</p>
+</div>
+</div>
+<p>
+Это описание вымышленных принципов, а не юридический
+документ или подтверждение реально работающих сервисов.
+</p>
+</section>
+
+<section id="community">
+<h2>Rubtsovo Community</h2>
+<p>Сообщество поклонников и пользователей проектов компании.</p>
+<div class="grid">
+<div class="card">
+<h3>Новости</h3>
+<p>Новости и обновления проектов.</p>
+</div>
+<div class="card">
+<h3>Обсуждения</h3>
+<p>Общение и разговоры о продукции.</p>
+</div>
+<div class="card">
+<h3>Предложения</h3>
+<p>Идеи для развития Rubtsovo Store.</p>
+</div>
+<div class="card">
+<h3>Отзывы</h3>
+<p>Мнения о концепциях устройств.</p>
+</div>
+</div>
+</section>
+
+<section id="contacts">
+<h2>Контакты</h2>
+<p>
+Rubtsovo Store — вымышленный проект.
+Официальные контактные данные не предусмотрены.
+</p>
+</section>
+
+<footer>
+<strong>RUBTSOVO STORE</strong>
+<p>Technology for everyone.</p>
+<p>Вымышленная компания. Все продукты являются концепциями.</p>
+<p>© Rubtsovo Store</p>
+</footer>
+
+</body>
+</html>
